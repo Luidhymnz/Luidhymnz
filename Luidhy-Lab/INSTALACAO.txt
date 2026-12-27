@@ -1,0 +1,21 @@
+LUIDHY.LAB — Instalação do perfil
+
+1. Crie no GitHub um repositório PÚBLICO com o nome exato Luidhymnz.
+   Se ele já existir, preserve seus outros arquivos e revise antes de substituir.
+2. Extraia o ZIP. A raiz do repositório deve conter README.md, assets/, scripts/ e .github/.
+   A pasta .github pode estar oculta no Windows; confira se foi copiada.
+3. Faça o commit e envie para a branch main. Exemplo, dentro de uma cópia clonada do repositório:
+   git status
+   git add README.md assets scripts .github
+   git commit -m "feat: personalize GitHub profile"
+   git push
+4. No repositório, abra a aba Actions > Update profile terminal > Run workflow.
+   Se Actions estiver desativado, ative-o. O workflow precisa de permissão de escrita em contents.
+5. Aguarde o workflow verde. O terminal inicialmente contém traços; após a execução,
+   aparecem dados reais. O painel atualiza diariamente (06:17 em Brasília).
+   Se houver erro de permissão ou proteção de branch, consulte o log; nenhum valor fictício é mostrado.
+6. O quarto é arte estática original, com Brasília e os dois cachorros. O terminal é dinâmico.
+   A previsão do tempo e um retrato ASCII não estão incluídos.
+   Os ícones externos dependem de skillicons.dev; o gráfico DEVAtlas depende do repositório existente.
+
+O perfil não foi publicado automaticamente. Revise os textos antes de publicar.

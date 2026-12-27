@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="365" viewBox="0 0 960 365" role="img" aria-labelledby="title desc">
+<title id="title">Luidhy Lab — terminal GitHub</title>
+<desc id="desc">Estatísticas públicas e últimos commits de projetos selecionados.</desc>
+<rect x="1" y="1" width="958" height="363" rx="12" fill="#0c1729" stroke="#34465d" stroke-width="2"/>
+<rect x="2" y="2" width="956" height="42" rx="10" fill="#17273e"/>
+<rect x="18" y="17" width="9" height="9" rx="1" fill="#d46e72"/>
+<rect x="36" y="17" width="9" height="9" rx="1" fill="#e9ba76"/>
+<rect x="54" y="17" width="9" height="9" rx="1" fill="#7ac79a"/>
+<text x="85" y="29" fill="#a9eed0" font-family="monospace" font-size="16" font-weight="bold" text-anchor="start">luidhy@github:~/status</text>
+<text x="936" y="29" fill="#8caec2" font-family="monospace" font-size="13" font-weight="normal" text-anchor="end">Primeira configuração</text>
+<rect x="20" y="62" width="294" height="78" rx="7" fill="#17283f"/>
+<text x="34" y="84" fill="#95b6c6" font-family="monospace" font-size="13" font-weight="normal" text-anchor="start">REPOSITÓRIOS PÚBLICOS</text>
+<text x="34" y="121" fill="#a9eed0" font-family="monospace" font-size="30" font-weight="bold" text-anchor="start">—</text>
+<rect x="333" y="62" width="294" height="78" rx="7" fill="#17283f"/>
+<text x="347" y="84" fill="#95b6c6" font-family="monospace" font-size="13" font-weight="normal" text-anchor="start">ESTRELAS • REPOS PRÓPRIOS</text>
+<text x="347" y="121" fill="#a9eed0" font-family="monospace" font-size="30" font-weight="bold" text-anchor="start">—</text>
+<rect x="646" y="62" width="294" height="78" rx="7" fill="#17283f"/>
+<text x="660" y="84" fill="#95b6c6" font-family="monospace" font-size="13" font-weight="normal" text-anchor="start">SEGUIDORES</text>
+<text x="660" y="121" fill="#a9eed0" font-family="monospace" font-size="30" font-weight="bold" text-anchor="start">—</text>
+<text x="22" y="174" fill="#a9eed0" font-family="monospace" font-size="19" font-weight="bold" text-anchor="start">$ git log --recent</text>
+<rect x="20" y="185" width="920" height="1" rx="0" fill="#34465d"/>
+<text x="25" y="219" fill="#95b6c6" font-family="monospace" font-size="16" font-weight="normal" text-anchor="start">Aguardando a primeira execução do GitHub Actions.</text>
+<text x="25" y="246" fill="#95b6c6" font-family="monospace" font-size="16" font-weight="normal" text-anchor="start">As informações serão preenchidas automaticamente.</text>
+<rect x="20" y="332" width="920" height="1" rx="0" fill="#34465d"/>
+<text x="25" y="350" fill="#7894aa" font-family="monospace" font-size="12" font-weight="normal" text-anchor="start">PUBLIC DATA / SELECTED PROJECTS</text>
+<text x="935" y="350" fill="#a9eed0" font-family="monospace" font-size="12" font-weight="normal" text-anchor="end">●  LUIDHY.LAB</text>
+</svg>
