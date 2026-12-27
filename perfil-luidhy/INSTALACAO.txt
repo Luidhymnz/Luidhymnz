@@ -1,0 +1,7 @@
+1. Copie README.md, assets/, scripts/ e .github/ para o repositório Luidhymnz.
+   Mantenha o seu assets/workspace.png (não veio no envio, por isso não está no ZIP).
+2. Se já houver outro arquivo de workflow "Update profile terminal" em .github/workflows, apague-o.
+3. (Retrato ASCII) Salve uma foto sua em assets/foto.jpg. Sem ela, é usado o avatar do GitHub.
+   Prefira rosto centralizado e fundo liso. A foto ficará pública no repositório.
+4. git add -A && git commit -m "feat: perfil animado" && git push
+5. Aba Actions > Update profile terminal > Run workflow. Depois, git pull antes de novas alterações.
